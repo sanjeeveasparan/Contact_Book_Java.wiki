@@ -1,4 +1,9 @@
 
+# Dec 18, 2021
+* Working on GUI, change GUI structure to Sanjeev and Thomas's style(blackjack) on Howie's local IDE(Intellij)
+> Success in setting background picture(customizing JPanel by overwriting "protected void paintComponent")
+> worked out button and mouse click/drag
+
 # Dec 16, 2021
 * attempted stacking text on image, no success 
 
