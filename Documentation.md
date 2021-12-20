@@ -1,6 +1,10 @@
 
+# Dec 19, 2021
+* Success in changing in JPanels[Howie]
+* problem: can't change panels unless changing the size of the panels
+
 # Dec 18, 2021
-* Working on GUI, change GUI structure to Sanjeev and Thomas's style(blackjack) on Howie's local IDE(Intellij)
+* Working on GUI, change GUI structure to Sanjeev and Thomas's style(blackjack) on Howie's local IDE(Intellij)[Howie]
 * * Success in setting background picture(customizing JPanel by overwriting "protected void paintComponent")
 * * worked out button and mouse click/drag
 
