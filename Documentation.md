@@ -1,6 +1,6 @@
 # Dec 19, 2021
-* Made detailed profiles accessible(support multi-screen interface) and editable(GUI side) profiles(Howie)
-* issue: no found ways of solving the white screen problem for the pages view(it doesn't happen to the detailed profiles)(Howie)
+* Made detailed profiles accessible(support multi-screen interface) and editable(GUI side) profiles[Howie]
+* issue: no found ways of solving the white screen problem for the pages view(it doesn't happen to the detailed profiles)[Howie]
 
 # Dec 19, 2021
 * Success in changing in JPanels[Howie]
