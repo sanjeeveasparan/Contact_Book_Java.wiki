@@ -1,5 +1,15 @@
-# Dec 19, 2021
-* Made detailed profiles accessible(support multi-screen interface) and editable(GUI side) profiles[Howie]
+# Dec 23, 2021
+* add page num, cell number, bgm        [Howie]
+* included and improved profile edit, improved profile addition interface.     [Howie]
+
+# Dec 22, 2021
+* rearrange the detailed profile interface         [Howie]
+
+# Dec 21, 2021
+* finalize page flipping mechanism[Howie]
+
+# Dec 20, 2021
+* Made detailed profiles accessible(support multi-screen interface) and editable(GUI side) profiles, dialogue style contact addition interface[Howie]
 * issue: no found ways of solving the white screen problem for the pages view(it doesn't happen to the detailed profiles)[Howie]
 
 # Dec 19, 2021
