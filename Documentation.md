@@ -1,3 +1,8 @@
+# Jan 14-16 & Jan 24, 2022
+* Reorganizing the code to make it more OOP designed
+  * Added an Object List that contains all the objects (Contacts)
+  * Adjusted the adding and editing contact function to work with the object list
+
 # Dec 23, 2021
 * add page num, cell number, bgm        [Howie]
 * included and improved profile edit, improved profile addition interface.     [Howie]
@@ -18,8 +23,8 @@
 
 # Dec 18, 2021
 * Working on GUI, change GUI structure to Sanjeev and Thomas's style(blackjack) on Howie's local IDE(Intellij)[Howie]
-* * Success in setting background picture(customizing JPanel by overwriting "protected void paintComponent")
-* * worked out button and mouse click/drag
+  * Success in setting background picture(customizing JPanel by overwriting "protected void paintComponent")
+  * worked out button and mouse click/drag
 
 # Dec 16, 2021
 * attempted stacking text on image, no success 
