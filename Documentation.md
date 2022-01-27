@@ -1,3 +1,9 @@
+# Jan 25-26, 2022
+* Making final additions
+  * Added a delete option to remove contacts
+  * Added a User file to control the list of contacts and its functionality
+  * Added a song 
+
 # Jan 14-16 & Jan 24, 2022
 * Reorganizing the code to make it more OOP designed
   * Added an Object List that contains all the objects (Contacts)
